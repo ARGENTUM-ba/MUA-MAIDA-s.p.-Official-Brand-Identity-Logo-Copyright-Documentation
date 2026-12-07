@@ -1,155 +1,189 @@
 # MUA-MAIDA-s.p.-Official-Brand-Identity-Logo-Copyright-Documentation
-OFFICIAL BRAND IDENTITY & COPYRIGHT NOTICE
 
-Brand: MUA MAIDA s.p.
-Owner: Maida Mehanović
-Author & Copyright Holder: Nedžad Tursunović
-Representing: ARGENTUM.ba · PREMIUM DIGITAL CORE
-Network: Specialized Member of Master Dizajn Network
+# OFFICIAL COPYRIGHT, OWNERSHIP & USAGE RIGHTS
 
-Cooperation Agreement: 01 November 2026
-Final Logo Date: 18 November 2026
+**Brand:** MUA MAIDA s.p.  
+**Business Owner:** Maida Mehanović
 
-1. COPYRIGHT OWNERSHIP
+**Author & Exclusive Rights Holder:** Nedžad Tursunović  
+**Professional Brand:** ARGENTUM.ba · PREMIUM DIGITAL CORE  
+**Network Affiliation:** Specialized Member of Master Dizajn Network
 
-The MUA MAIDA logo and original visual identity were created by Nedžad Tursunović.
+**Initial Cooperation:** 01 November 2026  
+**Original Logo Finalization:** 18 November 2026
 
-All rights belong to the author.
+---
 
-The author keeps full ownership and control of the original logo, design, graphics and all related creative materials.
+## 1. AUTHORSHIP & OWNERSHIP
 
-MUA MAIDA s.p. receives permission to use the logo only in the ways listed in this document.
+The original MUA MAIDA logo, icon and visual identity were created by:
 
-This permission does not transfer ownership or copyright to MUA MAIDA s.p.
+**Nedžad Tursunović**, who professionally presents himself under the name:
 
-2. WHAT MUA MAIDA IS ALLOWED TO DO
+**ARGENTUM.ba · PREMIUM DIGITAL CORE**  
+*Specialized Member of Master Dizajn Network.*
 
-MUA MAIDA s.p. may use the approved logo or icon for:
+**ALL RIGHTS TO THE ORIGINAL CREATIVE WORK BELONG TO THE AUTHOR, SUBJECT TO APPLICABLE LAW.**
 
-A. Social media profiles
+The author retains ownership and control of the original design, logo, icon, graphic elements, visual identity, creative files and related design materials.
 
-Instagram
+MUA MAIDA s.p. does not become the owner or co-author of these materials.
 
-Facebook
+The delivery or publication of logo files does not transfer ownership or unrestricted usage rights.
 
-TikTok
+## 2. RIGHTS GRANTED TO MUA MAIDA s.p.
 
-Other social media profiles
+MUA MAIDA s.p., owned by Maida Mehanović, receives limited permission to use the approved logo or icon ONLY in the following situations.
 
-B. Communication applications
+### 2.1 SOCIAL MEDIA PROFILE IMAGES
 
-Viber
+MUA MAIDA may use the approved logo or icon as a profile picture or account icon on its social media accounts, including:
 
-WhatsApp
+- Instagram
+- Facebook
+- TikTok
+- Other comparable social media platforms.
 
-Other messaging applications
+### 2.2 COMMUNICATION APPLICATIONS
 
-The logo or icon may be used as a profile picture or account icon.
+The approved logo or icon may be used as an account or profile icon on:
 
-C. Client photographs
+- Viber
+- WhatsApp
+- Other comparable messaging applications.
 
-The logo or icon may be placed on photographs of clients who have received services at the MUA MAIDA beauty studio.
+**This permission applies to profile identification only.**
 
-MUA MAIDA may publish these photographs on its social media profiles, subject to the clients' permission where required.
+### 2.3 PHOTOGRAPHS OF ACTUAL CLIENTS
 
-These are the only uses independently allowed under this permission.
+MUA MAIDA may place the approved logo or icon on photographs of clients who have actually received services at the MUA MAIDA beauty studio.
 
-3. WHAT MUST BE DONE BY THE AUTHOR
+MUA MAIDA may publish these photographs on its own social media profiles.
 
-All other work involving the MUA MAIDA logo and brand identity must be created or approved by Nedžad Tursunović.
+Client privacy and consent requirements must be respected.
 
-This includes:
+### 2.4 PUBLICATION OF APPROVED MATERIALS
 
-Website design and development.
+MUA MAIDA may publish, share and post finished content created and supplied by the author or expressly approved by him.
 
-Google Business and Google services.
+**THE RIGHT TO PUBLISH CONTENT DOES NOT INCLUDE THE RIGHT TO CREATE OR REDESIGN BRANDED MATERIALS INDEPENDENTLY.**
 
-Google advertising.
+These are the only uses independently authorized to MUA MAIDA s.p.
 
-Video production and editing.
+## 3. RIGHTS RESERVED EXCLUSIVELY TO THE AUTHOR
 
-Graphic design.
+All creative, graphic, technical and promotional work involving the MUA MAIDA brand identity, outside the limited permissions in Section 2, remains under the exclusive control of:
 
-Advertising and promotional materials.
+**Nedžad Tursunović**  
+**ARGENTUM.ba · PREMIUM DIGITAL CORE**  
+*Specialized Member of Master Dizajn Network.*
 
-Banners, covers, posters and printed materials.
+The author has the exclusive right to create, prepare, manage and approve the following brand applications:
 
-Marketing campaigns.
+### 3.1 WEB & DIGITAL INFRASTRUCTURE
 
-Content for other digital platforms.
+- Website design and development.
+- Landing pages and online presentation.
+- Website graphics and visual elements.
+- Digital brand implementation.
 
-Any other use not listed in Section 2.
+### 3.2 GOOGLE & ONLINE PLATFORMS
 
-MUA MAIDA may publish and share materials prepared and approved by the author.
+- Google Business Profile.
+- Google visual materials.
+- Google advertising.
+- Other online business and advertising platforms.
 
-The right to publish content does not mean the right to independently create or change branded designs.
+### 3.3 VIDEO PRODUCTION
 
-4. RESTRICTIONS
+- Video creation and editing.
+- Animation and motion graphics.
+- Promotional and commercial videos.
+- Branded video content.
+
+### 3.4 GRAPHIC DESIGN & ADVERTISING
+
+- Promotional graphics.
+- Advertisements and advertising campaigns.
+- Banners and cover designs.
+- Posters, flyers and brochures.
+- Printed materials.
+- Marketing materials and commercial presentations.
+
+### 3.5 OTHER BRAND APPLICATIONS
+
+Any other use of the MUA MAIDA logo, icon or visual identity that is not expressly permitted in Section 2.
+
+**MUA MAIDA MAY PUBLISH AND SHARE THE FINISHED MATERIALS PROVIDED AND APPROVED BY THE AUTHOR.**
+
+All creation, adaptation and production outside the permitted scope remain with ARGENTUM.ba.
+
+## 4. RESTRICTIONS ON LOGO USE
 
 Without prior written approval from the author, MUA MAIDA s.p. may not:
 
-Change or redesign the logo.
+- Modify, redraw or redesign the original logo.
+- Change the original colours, proportions or design.
+- Create independent versions or adaptations.
+- Create new promotional graphics using the logo outside the permitted scope.
+- Give original logo files to another designer or agency for independent adaptation.
+- Allow third parties or other businesses to use the logo.
+- Transfer or sublicense the granted usage permission.
+- Present the original logo or design as its own creation.
+- Use the logo for another business, product or commercial activity.
 
-Change its original colours or shape.
+**ALL RIGHTS NOT EXPRESSLY GRANTED REMAIN RESERVED TO THE AUTHOR.**
 
-Create new logo versions.
+## 5. UNAUTHORIZED USE & COMPENSATION
 
-Give the logo to another designer or company for new designs.
+Any use of the logo or protected visual identity outside the permitted scope constitutes unauthorized use and may represent a breach of the established usage conditions.
 
-Allow other businesses to use the logo.
+The intended compensation principle is:
 
-Use the logo outside the permitted purposes.
+# 2 × STANDARD ARGENTUM.ba SERVICE PRICE
 
-Transfer the usage permission to another person or business.
+For each established unauthorized use, the compensation calculation is based on **twice the standard price of the corresponding service** that ARGENTUM.ba would normally charge.
 
-All rights not expressly granted remain with the author.
+The applicable calculation, evidence, separate instances of unauthorized use and enforcement procedure are subject to the governing written terms and applicable law.
 
-5. UNAUTHORIZED USE
+The author reserves all available legal rights and remedies.
 
-Any use outside the approved permission is considered unauthorized.
+## 6. ORIGINAL FILES & CREATIVE DOCUMENTATION
 
-The agreed compensation principle is:
+The public repository contains selected official logo exports, icons and visual identity materials.
 
-2 × the standard price of the corresponding ARGENTUM.ba service.
+The original editable working files and private design materials remain under the author's control.
 
-The exact calculation, conditions and procedure will be defined in the separate written agreement signed by both parties.
+The publication of selected files does not grant unrestricted permission to reproduce, distribute, modify or commercially exploit them.
 
-This README documents the usage rules but does not replace the signed agreement.
+## 7. PROJECT CHRONOLOGY
 
-6. ORIGINAL FILES AND DOCUMENTATION
+| Date | Recorded event |
+|---|---|
+| 01 November 2026 | Initial cooperation understanding |
+| 18 November 2026 | Original logo finalized |
+| 07 December 2026 | Public copyright documentation project |
 
-This repository contains selected official logo and brand identity files.
+The project documentation may include original design records, file metadata, version history and cryptographic verification records.
 
-The original editable PSD working file remains privately stored by the author.
+These records support the documentation of authorship and file integrity.
 
-The public availability of these files does not mean that other people are free to use, copy, modify or distribute them.
+## 8. COPYRIGHT & FINAL NOTICE
 
-7. FORMAL AGREEMENT
+**© 2026 Nedžad Tursunović. All Rights Reserved.**
 
-A separate written agreement will define the complete rights and obligations of both parties.
+**ARGENTUM.ba · PREMIUM DIGITAL CORE**  
+*Specialized Member of Master Dizajn Network.*
 
-AUTHOR & COPYRIGHT HOLDER
+The MUA MAIDA logo and original visual identity are protected creative materials.
 
-Nedžad Tursunović
-ARGENTUM.ba · PREMIUM DIGITAL CORE
-Specialized Member of Master Dizajn Network
+MUA MAIDA s.p. receives only the limited usage permissions expressly described in this document.
 
-AUTHORIZED USER
+**NO OWNERSHIP TRANSFER. NO CO-AUTHORSHIP. NO UNRESTRICTED LICENSE.**
 
-MUA MAIDA s.p.
-Owner: Maida Mehanović
+All remaining rights belong to the original author.
 
-COPYRIGHT NOTICE
+---
 
-© 2026 Nedžad Tursunović. All Rights Reserved.
-
-The MUA MAIDA logo and original visual identity are protected creative works.
-
-MUA MAIDA s.p. has limited permission to use the logo only for the purposes described above.
-
-No ownership or unrestricted usage rights are transferred.
-
-ARGENTUM.ba · PREMIUM DIGITAL CORE
-Specialized Member of Master Dizajn Network
-
-Experience builds trust. Expertise sets standards.
+**ARGENTUM.ba · PREMIUM DIGITAL CORE**  
+*Experience builds trust. Expertise sets standards.*
